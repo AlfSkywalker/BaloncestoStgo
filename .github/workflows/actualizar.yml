@@ -1,22 +1,45 @@
 name: Actualizar datos
 on:
   schedule:
-    - cron: "0 */3 * * 6,0"      # fines de semana: cada 3 horas (hora UTC)
-    - cron: "0 8,20 * * 1-5"     # entre semana: dos veces al día
-  workflow_dispatch:             # permite lanzarlo a mano
+    - cron: "7 8,20 * * 1-5"   # entre semana: 2 veces al día (hora UTC)
+    - cron: "7 * * * 6,0"      # fines de semana: se lanza cada hora y el paso "Decidir" filtra
+  workflow_dispatch:           # permite lanzarlo a mano
 permissions:
   contents: write
 jobs:
   actualizar:
     runs-on: ubuntu-latest
     steps:
+      - name: Decidir si toca
+        id: decidir
+        env:
+          EVENTO: ${{ github.event_name }}
+          PROGRAMA: ${{ github.event.schedule }}
+        run: |
+          DOW=$(TZ=Europe/Madrid date +%u)   # 6 = sábado, 7 = domingo (hora de España)
+          H=$(TZ=Europe/Madrid date +%-H)    # hora local de España, 0-23
+          TOCA=no
+          if [ "$EVENTO" = "workflow_dispatch" ]; then TOCA=si
+          elif [ "$PROGRAMA" = "7 8,20 * * 1-5" ]; then TOCA=si
+          elif [ "$DOW" -ge 6 ]; then
+            if [ "$H" -ge 11 ] && [ "$H" -le 15 ]; then TOCA=si        # 11:00 a 15:00: cada hora
+            elif [ "$H" -ge 9 ] && [ "$H" -le 21 ] && [ $((H % 3)) -eq 0 ]; then TOCA=si   # resto del día: cada 3 h
+            fi
+          fi
+          echo "Hora local: $H, día: $DOW, toca: $TOCA"
+          echo "toca=$TOCA" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v4
+        if: steps.decidir.outputs.toca == 'si'
       - uses: actions/setup-python@v5
+        if: steps.decidir.outputs.toca == 'si'
         with:
           python-version: "3.12"
-      - run: pip install requests beautifulsoup4
-      - run: python fegaba_datos.py
+      - if: steps.decidir.outputs.toca == 'si'
+        run: pip install requests beautifulsoup4
+      - if: steps.decidir.outputs.toca == 'si'
+        run: python fegaba_datos.py
       - name: Guardar cambios
+        if: steps.decidir.outputs.toca == 'si'
         run: |
           git config user.name "actualizador"
           git config user.email "actions@users.noreply.github.com"
