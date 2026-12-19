@@ -1,0 +1,1095 @@
+{
+ "actualizado": "2026-12-19T22:47+00:00",
+ "grupos": [
+  {
+   "nombre": "Preminibasket masculino · Santiago, 1ª fase · Grupo 2",
+   "clasificacion": [
+    {
+     "pos": "1",
+     "equipo": "Compañía de María",
+     "pj": "3",
+     "pg": "3",
+     "pp": "0",
+     "pf": "179",
+     "pc": "27",
+     "pts": "6"
+    },
+    {
+     "pos": "2",
+     "equipo": "AMES",
+     "pj": "3",
+     "pg": "3",
+     "pp": "0",
+     "pf": "181",
+     "pc": "43",
+     "pts": "6"
+    },
+    {
+     "pos": "3",
+     "equipo": "GALOGRIN QUIROGA",
+     "pj": "4",
+     "pg": "2",
+     "pp": "2",
+     "pf": "116",
+     "pc": "182",
+     "pts": "6"
+    },
+    {
+     "pos": "4",
+     "equipo": "La Salle",
+     "pj": "4",
+     "pg": "1",
+     "pp": "3",
+     "pf": "102",
+     "pc": "197",
+     "pts": "5"
+    },
+    {
+     "pos": "5",
+     "equipo": "GALOGRIN PONDAL",
+     "pj": "4",
+     "pg": "0",
+     "pp": "4",
+     "pf": "73",
+     "pc": "202",
+     "pts": "4"
+    }
+   ],
+   "calendario": [
+    {
+     "jornada": "Jornada 1 - 08/11/2026",
+     "partidos": [
+      {
+       "local": "AMES",
+       "pl": "63",
+       "pv": "12",
+       "visitante": "La Salle",
+       "fecha": "07/11/2026 12:00",
+       "campo": "RESTOLLAL 3"
+      },
+      {
+       "local": "GALOGRIN PONDAL",
+       "pl": "8",
+       "pv": "58",
+       "visitante": "Compañía de María",
+       "fecha": "07/11/2026 10:45",
+       "campo": "RESTOLLAL 3"
+      },
+      {
+       "local": "DESCANSA",
+       "pl": "",
+       "pv": "",
+       "visitante": "GALOGRIN QUIROGA",
+       "fecha": "08/11/2026 0:00",
+       "campo": ""
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 2 - 15/11/2026",
+     "partidos": [
+      {
+       "local": "Compañía de María",
+       "pl": "",
+       "pv": "",
+       "visitante": "DESCANSA",
+       "fecha": "14/11/2026 0:00",
+       "campo": "A DETERMINAR SANTIAGO"
+      },
+      {
+       "local": "La Salle",
+       "pl": "51",
+       "pv": "35",
+       "visitante": "GALOGRIN PONDAL",
+       "fecha": "14/11/2026 9:30",
+       "campo": "LA SALLE"
+      },
+      {
+       "local": "GALOGRIN QUIROGA",
+       "pl": "23",
+       "pv": "60",
+       "visitante": "AMES",
+       "fecha": "14/11/2026 10:45",
+       "campo": "CARMEN ESTEVEZ"
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 3 - 22/11/2026",
+     "partidos": [
+      {
+       "local": "Compañía de María",
+       "pl": "55",
+       "pv": "5",
+       "visitante": "La Salle",
+       "fecha": "21/11/2026 9:30",
+       "campo": "RESTOLLAL 2"
+      },
+      {
+       "local": "GALOGRIN PONDAL",
+       "pl": "22",
+       "pv": "35",
+       "visitante": "GALOGRIN QUIROGA",
+       "fecha": "21/11/2026 9:30",
+       "campo": "QUIROGA PALACIOS"
+      },
+      {
+       "local": "DESCANSA",
+       "pl": "",
+       "pv": "",
+       "visitante": "AMES",
+       "fecha": "22/11/2026 0:00",
+       "campo": ""
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 4 - 13/12/2026",
+     "partidos": [
+      {
+       "local": "GALOGRIN QUIROGA",
+       "pl": "14",
+       "pv": "66",
+       "visitante": "Compañía de María",
+       "fecha": "12/12/2026 13:15",
+       "campo": "RESTOLLAL 2"
+      },
+      {
+       "local": "AMES",
+       "pl": "58",
+       "pv": "8",
+       "visitante": "GALOGRIN PONDAL",
+       "fecha": "12/12/2026 12:00",
+       "campo": "RESTOLLAL 2"
+      },
+      {
+       "local": "DESCANSA",
+       "pl": "",
+       "pv": "",
+       "visitante": "La Salle",
+       "fecha": "13/12/2026 0:00",
+       "campo": ""
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 5 - 20/12/2026",
+     "partidos": [
+      {
+       "local": "Compañía de María",
+       "pl": "0",
+       "pv": "0",
+       "visitante": "AMES",
+       "fecha": "09/01/2027 12:00",
+       "campo": "COMPAÑÍA DE MARÍA STGO"
+      },
+      {
+       "local": "GALOGRIN PONDAL",
+       "pl": "",
+       "pv": "",
+       "visitante": "DESCANSA",
+       "fecha": "19/12/2026 10:00",
+       "campo": "OS TILOS"
+      },
+      {
+       "local": "La Salle",
+       "pl": "34",
+       "pv": "44",
+       "visitante": "GALOGRIN QUIROGA",
+       "fecha": "19/12/2026 12:00",
+       "campo": "RESTOLLAL 3"
+      }
+     ]
+    }
+   ],
+   "equipos": [
+    {
+     "equipo": "La Salle",
+     "club": "SAN JUAN BAUTISTA",
+     "localidad": "Santiago de Compostela"
+    },
+    {
+     "equipo": "GALOGRIN PONDAL",
+     "club": "CD GALOGRIN",
+     "localidad": "Teo"
+    },
+    {
+     "equipo": "AMES",
+     "club": "A.D. BASQUET AMES",
+     "localidad": "Ames"
+    },
+    {
+     "equipo": "GALOGRIN QUIROGA",
+     "club": "CD GALOGRIN",
+     "localidad": "Teo"
+    },
+    {
+     "equipo": "Compañía de María",
+     "club": "C.D. COMPAÑIA DE MARIA DE SANTIAGO",
+     "localidad": "Santiago de Compostela"
+    }
+   ]
+  },
+  {
+   "nombre": "Preminibasket masculino · Santiago, 1ª fase · Grupo 4",
+   "clasificacion": [
+    {
+     "pos": "1",
+     "equipo": "La Salle Proyde",
+     "pj": "5",
+     "pg": "4",
+     "pp": "1",
+     "pf": "155",
+     "pc": "117",
+     "pts": "9"
+    },
+    {
+     "pos": "2",
+     "equipo": "CLUNY",
+     "pj": "5",
+     "pg": "3",
+     "pp": "2",
+     "pf": "130",
+     "pc": "92",
+     "pts": "8"
+    },
+    {
+     "pos": "3",
+     "equipo": "PIO XII CLUB DEPORTIVO- VERMELLO",
+     "pj": "4",
+     "pg": "3",
+     "pp": "1",
+     "pf": "121",
+     "pc": "84",
+     "pts": "7"
+    },
+    {
+     "pos": "4",
+     "equipo": "DELEITE BALONCESTO GALDEA SAPOCONCHO",
+     "pj": "5",
+     "pg": "2",
+     "pp": "3",
+     "pf": "106",
+     "pc": "111",
+     "pts": "7"
+    },
+    {
+     "pos": "5",
+     "equipo": "GALOGRIN PALACIOS",
+     "pj": "4",
+     "pg": "2",
+     "pp": "2",
+     "pf": "102",
+     "pc": "71",
+     "pts": "6"
+    },
+    {
+     "pos": "6",
+     "equipo": "ADB Fontiñas Branco",
+     "pj": "5",
+     "pg": "0",
+     "pp": "5",
+     "pf": "39",
+     "pc": "178",
+     "pts": "5"
+    }
+   ],
+   "calendario": [
+    {
+     "jornada": "Jornada 1 - 08/11/2026",
+     "partidos": [
+      {
+       "local": "GALOGRIN PALACIOS",
+       "pl": "28",
+       "pv": "23",
+       "visitante": "La Salle Proyde",
+       "fecha": "07/11/2026 10:00",
+       "campo": "LA SALLE"
+      },
+      {
+       "local": "CLUNY",
+       "pl": "33",
+       "pv": "6",
+       "visitante": "ADB Fontiñas Branco",
+       "fecha": "07/11/2026 13:15",
+       "campo": "MONTE DOS POSTES"
+      },
+      {
+       "local": "PIO XII CLUB DEPORTIVO- VERMELLO",
+       "pl": "34",
+       "pv": "14",
+       "visitante": "DELEITE BALONCESTO GALDEA SAPOCONCHO",
+       "fecha": "07/11/2026 13:15",
+       "campo": "RESTOLLAL 1"
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 2 - 15/11/2026",
+     "partidos": [
+      {
+       "local": "ADB Fontiñas Branco",
+       "pl": "13",
+       "pv": "29",
+       "visitante": "PIO XII CLUB DEPORTIVO- VERMELLO",
+       "fecha": "14/11/2026 13:15",
+       "campo": "RESTOLLAL 3"
+      },
+      {
+       "local": "La Salle Proyde",
+       "pl": "34",
+       "pv": "22",
+       "visitante": "CLUNY",
+       "fecha": "14/11/2026 10:45",
+       "campo": "LA SALLE"
+      },
+      {
+       "local": "DELEITE BALONCESTO GALDEA SAPOCONCHO",
+       "pl": "23",
+       "pv": "22",
+       "visitante": "GALOGRIN PALACIOS",
+       "fecha": "14/11/2026 10:45",
+       "campo": "RESTOLLAL 1"
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 3 - 22/11/2026",
+     "partidos": [
+      {
+       "local": "GALOGRIN PALACIOS",
+       "pl": "8",
+       "pv": "21",
+       "visitante": "CLUNY",
+       "fecha": "21/11/2026 13:15",
+       "campo": "QUIROGA PALACIOS"
+      },
+      {
+       "local": "PIO XII CLUB DEPORTIVO- VERMELLO",
+       "pl": "30",
+       "pv": "31",
+       "visitante": "La Salle Proyde",
+       "fecha": "21/11/2026 12:00",
+       "campo": "RESTOLLAL 1"
+      },
+      {
+       "local": "DELEITE BALONCESTO GALDEA SAPOCONCHO",
+       "pl": "32",
+       "pv": "0",
+       "visitante": "ADB Fontiñas Branco",
+       "fecha": "21/11/2026 12:00",
+       "campo": "CARMEN ESTEVEZ"
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 4 - 13/12/2026",
+     "partidos": [
+      {
+       "local": "GALOGRIN PALACIOS",
+       "pl": "44",
+       "pv": "4",
+       "visitante": "ADB Fontiñas Branco",
+       "fecha": "12/12/2026 9:30",
+       "campo": "CARMEN ESTEVEZ"
+      },
+      {
+       "local": "La Salle Proyde",
+       "pl": "27",
+       "pv": "21",
+       "visitante": "DELEITE BALONCESTO GALDEA SAPOCONCHO",
+       "fecha": "12/12/2026 10:45",
+       "campo": "CARMEN ESTEVEZ"
+      },
+      {
+       "local": "CLUNY",
+       "pl": "26",
+       "pv": "28",
+       "visitante": "PIO XII CLUB DEPORTIVO- VERMELLO",
+       "fecha": "12/12/2026 12:00",
+       "campo": "CARMEN ESTEVEZ"
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 5 - 20/12/2026",
+     "partidos": [
+      {
+       "local": "PIO XII CLUB DEPORTIVO- VERMELLO",
+       "pl": "50",
+       "pv": "0",
+       "visitante": "GALOGRIN PALACIOS",
+       "fecha": "19/12/2026 9:30",
+       "campo": "RESTOLLAL 3"
+      },
+      {
+       "local": "ADB Fontiñas Branco",
+       "pl": "16",
+       "pv": "40",
+       "visitante": "La Salle Proyde",
+       "fecha": "19/12/2026 13:15",
+       "campo": "IES ANTÓN FRAGUAS"
+      },
+      {
+       "local": "DELEITE BALONCESTO GALDEA SAPOCONCHO",
+       "pl": "16",
+       "pv": "28",
+       "visitante": "CLUNY",
+       "fecha": "19/12/2026 10:45",
+       "campo": "IES LAMAS DE ABADE"
+      }
+     ]
+    }
+   ],
+   "equipos": [
+    {
+     "equipo": "PIO XII CLUB DEPORTIVO- VERMELLO",
+     "club": "PIO XII CLUB DEPORTIVO",
+     "localidad": "Santiago de Compostela"
+    },
+    {
+     "equipo": "La Salle Proyde",
+     "club": "SAN JUAN BAUTISTA",
+     "localidad": "Santiago de Compostela"
+    },
+    {
+     "equipo": "DELEITE BALONCESTO GALDEA SAPOCONCHO",
+     "club": "BALONCESTO GALDEA",
+     "localidad": "Brión Brión"
+    },
+    {
+     "equipo": "GALOGRIN PALACIOS",
+     "club": "CD GALOGRIN",
+     "localidad": "Teo"
+    },
+    {
+     "equipo": "CLUNY",
+     "club": "CD SAN JOSE DE CLUNY",
+     "localidad": "Santiago de Compostela"
+    },
+    {
+     "equipo": "ADB Fontiñas Branco",
+     "club": "A.D.B. FONTIÑAS",
+     "localidad": "Santiago de Compostela"
+    }
+   ]
+  },
+  {
+   "nombre": "Preminibasket femenino · Santiago, 1ª fae · Grupo 1",
+   "clasificacion": [
+    {
+     "pos": "1",
+     "equipo": "La Salle",
+     "pj": "5",
+     "pg": "5",
+     "pp": "0",
+     "pf": "264",
+     "pc": "74",
+     "pts": "10"
+    },
+    {
+     "pos": "2",
+     "equipo": "GALOGRIN PONDAL",
+     "pj": "4",
+     "pg": "3",
+     "pp": "1",
+     "pf": "188",
+     "pc": "89",
+     "pts": "7"
+    },
+    {
+     "pos": "3",
+     "equipo": "ADB Fontiñas Balidea",
+     "pj": "4",
+     "pg": "3",
+     "pp": "1",
+     "pf": "156",
+     "pc": "100",
+     "pts": "7"
+    },
+    {
+     "pos": "4",
+     "equipo": "DELEITE BALONCESTO GALDEA COTÓN",
+     "pj": "4",
+     "pg": "2",
+     "pp": "2",
+     "pf": "104",
+     "pc": "144",
+     "pts": "6"
+    },
+    {
+     "pos": "5",
+     "equipo": "FUNDACION EDUCACION E DEPORTE DE SANTIAGO-FEDESA",
+     "pj": "5",
+     "pg": "1",
+     "pp": "4",
+     "pf": "116",
+     "pc": "139",
+     "pts": "6"
+    },
+    {
+     "pos": "6",
+     "equipo": "PIO XII CLUB DEPORTIVO-VERMELLO",
+     "pj": "4",
+     "pg": "1",
+     "pp": "3",
+     "pf": "49",
+     "pc": "186",
+     "pts": "5"
+    },
+    {
+     "pos": "7",
+     "equipo": "PIO XII CLUB DEPORTIVO-BRANCO",
+     "pj": "4",
+     "pg": "0",
+     "pp": "4",
+     "pf": "52",
+     "pc": "197",
+     "pts": "4"
+    }
+   ],
+   "calendario": [
+    {
+     "jornada": "Jornada 1 - 08/11/2026",
+     "partidos": [
+      {
+       "local": "ADB Fontiñas Balidea",
+       "pl": "7",
+       "pv": "57",
+       "visitante": "La Salle",
+       "fecha": "07/11/2026 13:15",
+       "campo": "RESTOLLAL 3"
+      },
+      {
+       "local": "PIO XII CLUB DEPORTIVO-VERMELLO",
+       "pl": "2",
+       "pv": "52",
+       "visitante": "GALOGRIN PONDAL",
+       "fecha": "07/11/2026 10:45",
+       "campo": "RESTOLLAL 1"
+      },
+      {
+       "local": "DESCANSA",
+       "pl": "",
+       "pv": "",
+       "visitante": "PIO XII CLUB DEPORTIVO-BRANCO",
+       "fecha": "08/11/2026 0:00",
+       "campo": ""
+      },
+      {
+       "local": "FUNDACION EDUCACION E DEPORTE DE SANTIAGO-FEDESA",
+       "pl": "16",
+       "pv": "18",
+       "visitante": "DELEITE BALONCESTO GALDEA COTÓN",
+       "fecha": "07/11/2026 9:30",
+       "campo": "RESTOLLAL 1"
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 2 - 15/11/2026",
+     "partidos": [
+      {
+       "local": "GALOGRIN PONDAL",
+       "pl": "47",
+       "pv": "16",
+       "visitante": "FUNDACION EDUCACION E DEPORTE DE SANTIAGO-FEDESA",
+       "fecha": "14/11/2026 9:30",
+       "campo": "RESTOLLAL 2"
+      },
+      {
+       "local": "La Salle",
+       "pl": "52",
+       "pv": "2",
+       "visitante": "PIO XII CLUB DEPORTIVO-VERMELLO",
+       "fecha": "14/11/2026 10:45",
+       "campo": "LA SALLE"
+      },
+      {
+       "local": "PIO XII CLUB DEPORTIVO-BRANCO",
+       "pl": "7",
+       "pv": "58",
+       "visitante": "ADB Fontiñas Balidea",
+       "fecha": "14/11/2026 9:30",
+       "campo": "RESTOLLAL 3"
+      },
+      {
+       "local": "DELEITE BALONCESTO GALDEA COTÓN",
+       "pl": "",
+       "pv": "",
+       "visitante": "DESCANSA",
+       "fecha": "15/11/2026 0:00",
+       "campo": "NEGREIRA PEDRA MAMOA"
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 3 - 22/11/2026",
+     "partidos": [
+      {
+       "local": "PIO XII CLUB DEPORTIVO-VERMELLO",
+       "pl": "29",
+       "pv": "24",
+       "visitante": "PIO XII CLUB DEPORTIVO-BRANCO",
+       "fecha": "21/11/2026 9:30",
+       "campo": "RESTOLLAL 1"
+      },
+      {
+       "local": "DESCANSA",
+       "pl": "",
+       "pv": "",
+       "visitante": "ADB Fontiñas Balidea",
+       "fecha": "22/11/2026 0:00",
+       "campo": ""
+      },
+      {
+       "local": "FUNDACION EDUCACION E DEPORTE DE SANTIAGO-FEDESA",
+       "pl": "10",
+       "pv": "40",
+       "visitante": "La Salle",
+       "fecha": "21/11/2026 10:45",
+       "campo": "RESTOLLAL 1"
+      },
+      {
+       "local": "DELEITE BALONCESTO GALDEA COTÓN",
+       "pl": "18",
+       "pv": "46",
+       "visitante": "GALOGRIN PONDAL",
+       "fecha": "21/11/2026 12:00",
+       "campo": "RESTOLLAL 3"
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 4 - 13/12/2026",
+     "partidos": [
+      {
+       "local": "GALOGRIN PONDAL",
+       "pl": "",
+       "pv": "",
+       "visitante": "DESCANSA",
+       "fecha": "12/12/2026 12:00",
+       "campo": "OS TILOS"
+      },
+      {
+       "local": "La Salle",
+       "pl": "62",
+       "pv": "12",
+       "visitante": "DELEITE BALONCESTO GALDEA COTÓN",
+       "fecha": "12/12/2026 10:45",
+       "campo": "RESTOLLAL 1"
+      },
+      {
+       "local": "PIO XII CLUB DEPORTIVO-BRANCO",
+       "pl": "1",
+       "pv": "54",
+       "visitante": "FUNDACION EDUCACION E DEPORTE DE SANTIAGO-FEDESA",
+       "fecha": "12/12/2026 13:15",
+       "campo": "PIO XII"
+      },
+      {
+       "local": "ADB Fontiñas Balidea",
+       "pl": "58",
+       "pv": "16",
+       "visitante": "PIO XII CLUB DEPORTIVO-VERMELLO",
+       "fecha": "12/12/2026 10:45",
+       "campo": "IES ANTÓN FRAGUAS"
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 5 - 20/12/2026",
+     "partidos": [
+      {
+       "local": "GALOGRIN PONDAL",
+       "pl": "43",
+       "pv": "53",
+       "visitante": "La Salle",
+       "fecha": "19/12/2026 13:15",
+       "campo": "RESTOLLAL 3"
+      },
+      {
+       "local": "DESCANSA",
+       "pl": "",
+       "pv": "",
+       "visitante": "PIO XII CLUB DEPORTIVO-VERMELLO",
+       "fecha": "20/12/2026 0:00",
+       "campo": ""
+      },
+      {
+       "local": "FUNDACION EDUCACION E DEPORTE DE SANTIAGO-FEDESA",
+       "pl": "20",
+       "pv": "33",
+       "visitante": "ADB Fontiñas Balidea",
+       "fecha": "19/12/2026 12:00",
+       "campo": "IES ANTÓN FRAGUAS"
+      },
+      {
+       "local": "DELEITE BALONCESTO GALDEA COTÓN",
+       "pl": "56",
+       "pv": "20",
+       "visitante": "PIO XII CLUB DEPORTIVO-BRANCO",
+       "fecha": "19/12/2026 9:30",
+       "campo": "RESTOLLAL 1"
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 6 - 17/01/2027",
+     "partidos": [
+      {
+       "local": "PIO XII CLUB DEPORTIVO-BRANCO",
+       "pl": "0",
+       "pv": "0",
+       "visitante": "GALOGRIN PONDAL",
+       "fecha": "16/01/2027 10:00",
+       "campo": "A DETERMINAR SANTIAGO"
+      },
+      {
+       "local": "ADB Fontiñas Balidea",
+       "pl": "0",
+       "pv": "0",
+       "visitante": "DELEITE BALONCESTO GALDEA COTÓN",
+       "fecha": "16/01/2027 10:00",
+       "campo": "MONTE DOS POSTES"
+      },
+      {
+       "local": "PIO XII CLUB DEPORTIVO-VERMELLO",
+       "pl": "0",
+       "pv": "0",
+       "visitante": "FUNDACION EDUCACION E DEPORTE DE SANTIAGO-FEDESA",
+       "fecha": "16/01/2027 12:00",
+       "campo": "A DETERMINAR SANTIAGO"
+      },
+      {
+       "local": "DESCANSA",
+       "pl": "",
+       "pv": "",
+       "visitante": "La Salle",
+       "fecha": "17/01/2027 0:00",
+       "campo": ""
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 7 - 24/01/2027",
+     "partidos": [
+      {
+       "local": "DELEITE BALONCESTO GALDEA COTÓN",
+       "pl": "0",
+       "pv": "0",
+       "visitante": "PIO XII CLUB DEPORTIVO-VERMELLO",
+       "fecha": "-",
+       "campo": "NEGREIRA PEDRA MAMOA"
+      },
+      {
+       "local": "GALOGRIN PONDAL",
+       "pl": "0",
+       "pv": "0",
+       "visitante": "ADB Fontiñas Balidea",
+       "fecha": "-",
+       "campo": "OS TILOS"
+      },
+      {
+       "local": "La Salle",
+       "pl": "0",
+       "pv": "0",
+       "visitante": "PIO XII CLUB DEPORTIVO-BRANCO",
+       "fecha": "-",
+       "campo": "LA SALLE"
+      },
+      {
+       "local": "FUNDACION EDUCACION E DEPORTE DE SANTIAGO-FEDESA",
+       "pl": "",
+       "pv": "",
+       "visitante": "DESCANSA",
+       "fecha": "24/01/2027 0:00",
+       "campo": "A DETERMINAR SANTIAGO"
+      }
+     ]
+    }
+   ],
+   "equipos": [
+    {
+     "equipo": "FUNDACION EDUCACION E DEPORTE DE SANTIAGO-FEDESA",
+     "club": "FUNDACION EDUCACION E DEPORTE DE SANTIAGO-FEDESA",
+     "localidad": "Santiago de Compostela"
+    },
+    {
+     "equipo": "PIO XII CLUB DEPORTIVO-VERMELLO",
+     "club": "PIO XII CLUB DEPORTIVO",
+     "localidad": "Santiago de Compostela"
+    },
+    {
+     "equipo": "PIO XII CLUB DEPORTIVO-BRANCO",
+     "club": "PIO XII CLUB DEPORTIVO",
+     "localidad": "Santiago de Compostela"
+    },
+    {
+     "equipo": "La Salle",
+     "club": "SAN JUAN BAUTISTA",
+     "localidad": "Santiago de Compostela"
+    },
+    {
+     "equipo": "DELEITE BALONCESTO GALDEA COTÓN",
+     "club": "BALONCESTO GALDEA",
+     "localidad": "Brión Brión"
+    },
+    {
+     "equipo": "ADB Fontiñas Balidea",
+     "club": "A.D.B. FONTIÑAS",
+     "localidad": "Santiago de Compostela"
+    },
+    {
+     "equipo": "GALOGRIN PONDAL",
+     "club": "CD GALOGRIN",
+     "localidad": "Teo"
+    }
+   ]
+  },
+  {
+   "nombre": "Preminibasket femenino · Santiago, 1ª fae · Grupo 2",
+   "clasificacion": [
+    {
+     "pos": "1",
+     "equipo": "DELEITE BALONCESTO GALDEA PÍNTEGA",
+     "pj": "4",
+     "pg": "4",
+     "pp": "0",
+     "pf": "225",
+     "pc": "50",
+     "pts": "8"
+    },
+    {
+     "pos": "2",
+     "equipo": "GALOTEO",
+     "pj": "4",
+     "pg": "3",
+     "pp": "1",
+     "pf": "157",
+     "pc": "79",
+     "pts": "7"
+    },
+    {
+     "pos": "3",
+     "equipo": "La Salle Proyde",
+     "pj": "4",
+     "pg": "3",
+     "pp": "1",
+     "pf": "161",
+     "pc": "118",
+     "pts": "7"
+    },
+    {
+     "pos": "4",
+     "equipo": "A.D. MANUEL PELETEIRO",
+     "pj": "4",
+     "pg": "1",
+     "pp": "3",
+     "pf": "112",
+     "pc": "195",
+     "pts": "5"
+    },
+    {
+     "pos": "5",
+     "equipo": "CLUNY",
+     "pj": "4",
+     "pg": "1",
+     "pp": "3",
+     "pf": "77",
+     "pc": "200",
+     "pts": "5"
+    },
+    {
+     "pos": "6",
+     "equipo": "REES SOLAR GALO QUIROGA",
+     "pj": "4",
+     "pg": "0",
+     "pp": "4",
+     "pf": "85",
+     "pc": "175",
+     "pts": "4"
+    }
+   ],
+   "calendario": [
+    {
+     "jornada": "Jornada 1 - 15/11/2026",
+     "partidos": [
+      {
+       "local": "CLUNY",
+       "pl": "4",
+       "pv": "44",
+       "visitante": "GALOTEO",
+       "fecha": "14/11/2026 12:00",
+       "campo": "RESTOLLAL 3"
+      },
+      {
+       "local": "La Salle Proyde",
+       "pl": "32",
+       "pv": "19",
+       "visitante": "REES SOLAR GALO QUIROGA",
+       "fecha": "14/11/2026 10:45",
+       "campo": "RESTOLLAL 3"
+      },
+      {
+       "local": "A.D. MANUEL PELETEIRO",
+       "pl": "10",
+       "pv": "80",
+       "visitante": "DELEITE BALONCESTO GALDEA PÍNTEGA",
+       "fecha": "14/11/2026 13:15",
+       "campo": "RESTOLLAL 1"
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 2 - 22/11/2026",
+     "partidos": [
+      {
+       "local": "REES SOLAR GALO QUIROGA",
+       "pl": "20",
+       "pv": "45",
+       "visitante": "A.D. MANUEL PELETEIRO",
+       "fecha": "21/11/2026 10:45",
+       "campo": "RESTOLLAL 3"
+      },
+      {
+       "local": "GALOTEO",
+       "pl": "41",
+       "pv": "22",
+       "visitante": "La Salle Proyde",
+       "fecha": "21/11/2026 9:30",
+       "campo": "RESTOLLAL 3"
+      },
+      {
+       "local": "DELEITE BALONCESTO GALDEA PÍNTEGA",
+       "pl": "58",
+       "pv": "8",
+       "visitante": "CLUNY",
+       "fecha": "21/11/2026 9:30",
+       "campo": "CARMEN ESTEVEZ"
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 3 - 13/12/2026",
+     "partidos": [
+      {
+       "local": "CLUNY",
+       "pl": "23",
+       "pv": "58",
+       "visitante": "La Salle Proyde",
+       "fecha": "12/12/2026 10:45",
+       "campo": "RESTOLLAL 2"
+      },
+      {
+       "local": "A.D. MANUEL PELETEIRO",
+       "pl": "22",
+       "pv": "46",
+       "visitante": "GALOTEO",
+       "fecha": "12/12/2026 9:30",
+       "campo": "RESTOLLAL 3"
+      },
+      {
+       "local": "DELEITE BALONCESTO GALDEA PÍNTEGA",
+       "pl": "56",
+       "pv": "6",
+       "visitante": "REES SOLAR GALO QUIROGA",
+       "fecha": "12/12/2026 13:15",
+       "campo": "RESTOLLAL 1"
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 4 - 20/12/2026",
+     "partidos": [
+      {
+       "local": "CLUNY",
+       "pl": "42",
+       "pv": "40",
+       "visitante": "REES SOLAR GALO QUIROGA",
+       "fecha": "19/12/2026 13:15",
+       "campo": "RESTOLLAL 1"
+      },
+      {
+       "local": "GALOTEO",
+       "pl": "26",
+       "pv": "31",
+       "visitante": "DELEITE BALONCESTO GALDEA PÍNTEGA",
+       "fecha": "19/12/2026 13:15",
+       "campo": "IES LAMAS DE ABADE"
+      },
+      {
+       "local": "La Salle Proyde",
+       "pl": "49",
+       "pv": "35",
+       "visitante": "A.D. MANUEL PELETEIRO",
+       "fecha": "19/12/2026 10:45",
+       "campo": "RESTOLLAL 1"
+      }
+     ]
+    },
+    {
+     "jornada": "Jornada 5 - 17/01/2027",
+     "partidos": [
+      {
+       "local": "A.D. MANUEL PELETEIRO",
+       "pl": "0",
+       "pv": "0",
+       "visitante": "CLUNY",
+       "fecha": "16/01/2027 12:00",
+       "campo": "MONTOUTO II"
+      },
+      {
+       "local": "REES SOLAR GALO QUIROGA",
+       "pl": "0",
+       "pv": "0",
+       "visitante": "GALOTEO",
+       "fecha": "16/01/2027 12:00",
+       "campo": "OS TILOS"
+      },
+      {
+       "local": "DELEITE BALONCESTO GALDEA PÍNTEGA",
+       "pl": "0",
+       "pv": "0",
+       "visitante": "La Salle Proyde",
+       "fecha": "17/01/2027 0:00",
+       "campo": "MUNICIPAL DE BRION"
+      }
+     ]
+    }
+   ],
+   "equipos": [
+    {
+     "equipo": "La Salle Proyde",
+     "club": "SAN JUAN BAUTISTA",
+     "localidad": "Santiago de Compostela"
+    },
+    {
+     "equipo": "DELEITE BALONCESTO GALDEA PÍNTEGA",
+     "club": "BALONCESTO GALDEA",
+     "localidad": "Brión Brión"
+    },
+    {
+     "equipo": "A.D. MANUEL PELETEIRO",
+     "club": "A.D. MANUEL PELETEIRO",
+     "localidad": "Santiago de Compostela"
+    },
+    {
+     "equipo": "REES SOLAR GALO QUIROGA",
+     "club": "CD GALOGRIN",
+     "localidad": "Teo"
+    },
+    {
+     "equipo": "GALOTEO",
+     "club": "CD GALOGRIN",
+     "localidad": "Teo"
+    },
+    {
+     "equipo": "CLUNY",
+     "club": "CD SAN JOSE DE CLUNY",
+     "localidad": "Santiago de Compostela"
+    }
+   ]
+  }
+ ]
+}

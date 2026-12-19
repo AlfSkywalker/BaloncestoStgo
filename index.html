@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Baloncesto base</title>
+<style>
+:root{--bg:#fff;--fg:#1a1a1a;--mut:#666;--card:#f1f3f6;--acc:#d9531e;--ok:#1a7f37;--ko:#c62828}
+@media(prefers-color-scheme:dark){:root{--bg:#111;--fg:#eee;--mut:#9aa3ab;--card:#1c1f24;--acc:#ff8a57;--ok:#4cc26a;--ko:#ff6b6b}}
+*{box-sizing:border-box}body{margin:0;font:16px system-ui,sans-serif;background:var(--bg);color:var(--fg);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+header{padding:12px 14px 4px}h1{font-size:18px;margin:0 0 8px}select{width:100%;padding:10px;margin:0 0 6px;font-size:16px;border-radius:8px;border:1px solid var(--mut);background:var(--card);color:var(--fg)}
+nav{display:flex;gap:6px;padding:6px 14px;position:sticky;top:0;background:var(--bg)}nav button{flex:1;padding:10px 4px;border:0;border-radius:8px;background:var(--card);color:var(--fg);font-size:15px}nav button.on{background:var(--acc);color:#fff}
+main{padding:6px 14px 30px}h2{font-size:15px;color:var(--mut);margin:16px 0 6px}
+.card{background:var(--card);border-radius:12px;padding:12px;margin:6px 0}.m{display:grid;grid-template-columns:1fr auto 1fr;gap:6px;align-items:center;background:var(--card);border-radius:10px;padding:10px;margin:6px 0}
+.s{font-weight:700;font-size:18px;text-align:center;min-width:70px}.r{text-align:right}.f{grid-column:1/4;color:var(--mut);font-size:13px;text-align:center}.me{color:var(--acc);font-weight:700}
+.w{color:var(--ok)}.l{color:var(--ko)}.big .s{font-size:24px}.ft{color:var(--mut);font-size:12px;text-align:center;margin-top:20px}
+table{width:100%;border-collapse:collapse;font-size:14px}td,th{padding:7px 4px;text-align:center}td:nth-child(2),th:nth-child(2){text-align:left}tr.me td{color:var(--acc);font-weight:700}th{color:var(--mut);font-weight:600}
+</style></head><body>
+<header><h1>🏀 Baloncesto base</h1><select id="gr" hidden></select><select id="eq"></select></header>
+<nav><button data-t="mi" class="on">Mi equipo</button><button data-t="cal">Calendario</button><button data-t="cla">Clasificación</button></nav>
+<main id="v">Cargando…</main>
+<script>
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const get=k=>{try{return localStorage.getItem(k)}catch(e){return null}},set=(k,v)=>{try{localStorage.setItem(k,v)}catch(e){}};
+const F=s=>{const m=/(\d+)\/(\d+)\/(\d+)(?:\s+(\d+):(\d+))?/.exec(s||'');return m?new Date(+m[3],m[2]-1,+m[1],+(m[4]||0),+(m[5]||0)):new Date(0)};
+const jugado=p=>p.pl!==''&&p.pv!==''&&!(p.pl==='0'&&p.pv==='0'),bye=n=>/^descansa$/i.test(n);
+let D,gi=0,fav='',tab='mi';
+const G=()=>D.grupos[gi],equipos=()=>G().clasificacion.map(c=>c.equipo);
+function setFav(){fav=get('fav:'+G().nombre)||equipos().find(e=>/la salle/i.test(e))||''}
+function partido(p,big){const sc=jugado(p)?`${esc(p.pl)} – ${esc(p.pv)}`:'vs',c=n=>n===fav?'me':'';
+ return `<div class="m ${big?'big':''}"><div class="${c(p.local)}">${esc(p.local)}</div><div class="s">${sc}</div><div class="r ${c(p.visitante)}">${esc(p.visitante)}</div><div class="f">${esc(p.fecha)}${p.campo?' · '+esc(p.campo):''}</div></div>`}
+function mi(){const g=G();if(!fav)return'<p>Elige tu equipo arriba.</p>';
+ const ps=g.calendario.flatMap(j=>j.partidos).filter(p=>(p.local===fav||p.visitante===fav)&&!bye(p.local)&&!bye(p.visitante)).sort((a,b)=>F(a.fecha)-F(b.fecha));
+ const jug=ps.filter(jugado),pro=ps.filter(p=>!jugado(p)),u=jug[jug.length-1];let h='';
+ if(u){const a=u.local===fav?+u.pl:+u.pv,b=u.local===fav?+u.pv:+u.pl;h+=`<h2>Último resultado · <span class="${a>b?'w':'l'}">${a>b?'Victoria':'Derrota'}</span></h2>`+partido(u,1)}
+ if(pro.length)h+='<h2>Próximo partido</h2>'+partido(pro[0],1);
+ const c=g.clasificacion.find(x=>x.equipo===fav);if(c)h+=`<h2>Clasificación</h2><div class="card">${c.pos}º · ${c.pg} ganados, ${c.pp} perdidos · ${c.pts} pts</div>`;
+ return h+'<h2>Todos sus partidos</h2>'+ps.map(p=>partido(p)).join('')}
+const cal=()=>G().calendario.map(j=>`<h2>${esc(j.jornada)}</h2>`+j.partidos.map(p=>partido(p)).join('')).join('');
+const cla=()=>`<table><tr><th>#</th><th>Equipo</th><th>PJ</th><th>PG</th><th>PP</th><th>Pts</th></tr>${G().clasificacion.map(c=>`<tr class="${c.equipo===fav?'me':''}"><td>${esc(c.pos)}</td><td>${esc(c.equipo)}</td><td>${c.pj}</td><td>${c.pg}</td><td>${c.pp}</td><td>${c.pts}</td></tr>`).join('')}</table><p class="ft">PJ jugados · PG ganados · PP perdidos</p>`;
+function pinta(){const sel=$('#eq');sel.innerHTML='<option value="">— Elige tu equipo —</option>'+equipos().map(e=>`<option ${e===fav?'selected':''}>${esc(e)}</option>`).join('');
+ $('#v').innerHTML=({mi,cal,cla})[tab]()+`<p class="ft">Datos de FEGABA · actualizado ${esc(new Date(D.actualizado).toLocaleString('es-ES'))}</p>`}
+fetch('datos.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{D=d;const gs=$('#gr');
+ if(d.grupos.length>1){gs.hidden=false;gs.innerHTML=d.grupos.map((g,i)=>`<option value="${i}">${esc(g.nombre)}</option>`).join('');gs.onchange=()=>{gi=+gs.value;setFav();pinta()}}
+ setFav();pinta()}).catch(()=>$('#v').textContent='No se pudieron cargar los datos.');
+$('#eq').onchange=e=>{fav=e.target.value;set('fav:'+G().nombre,fav);pinta()};
+document.querySelectorAll('nav button').forEach(b=>b.onclick=()=>{tab=b.dataset.t;document.querySelectorAll('nav button').forEach(x=>x.classList.toggle('on',x===b));pinta()});
+</script></body></html>
