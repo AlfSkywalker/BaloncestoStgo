@@ -1,0 +1,24 @@
+name: Actualizar datos
+on:
+  schedule:
+    - cron: "0 */3 * * 6,0"      # fines de semana: cada 3 horas (hora UTC)
+    - cron: "0 8,20 * * 1-5"     # entre semana: dos veces al día
+  workflow_dispatch:             # permite lanzarlo a mano
+permissions:
+  contents: write
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - run: python fegaba_datos.py
+      - name: Guardar cambios
+        run: |
+          git config user.name "actualizador"
+          git config user.email "actions@users.noreply.github.com"
+          git add datos.json
+          git diff --staged --quiet || (git commit -m "Actualizar datos" && git push)
