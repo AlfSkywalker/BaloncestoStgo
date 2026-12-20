@@ -2,7 +2,7 @@ name: Actualizar datos
 on:
   schedule:
     - cron: "7 8,20 * * 1-5"   # entre semana: 2 veces al día (hora UTC)
-    - cron: "7 * * * 6,0"      # fines de semana: se lanza cada hora y el paso "Decidir" filtra
+    - cron: "7 7-20 * * 6,0"   # fines de semana: se lanza cada hora de día y el paso "Decidir" filtra
   workflow_dispatch:           # permite lanzarlo a mano
 permissions:
   contents: write
