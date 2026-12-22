@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-22T08:56+00:00",
+ "actualizado": "2026-12-22T20:49+00:00",
  "grupos": [
   {
    "nombre": "Preminibasket masculino · Santiago, 1ª fase · Grupo 2",
@@ -245,6 +245,16 @@
     },
     {
      "pos": "2",
+     "equipo": "PIO XII CLUB DEPORTIVO- VERMELLO",
+     "pj": "5",
+     "pg": "4",
+     "pp": "1",
+     "pf": "171",
+     "pc": "84",
+     "pts": "9"
+    },
+    {
+     "pos": "3",
      "equipo": "CLUNY",
      "pj": "5",
      "pg": "3",
@@ -252,16 +262,6 @@
      "pf": "130",
      "pc": "92",
      "pts": "8"
-    },
-    {
-     "pos": "3",
-     "equipo": "PIO XII CLUB DEPORTIVO- VERMELLO",
-     "pj": "4",
-     "pg": "3",
-     "pp": "1",
-     "pf": "121",
-     "pc": "84",
-     "pts": "7"
     },
     {
      "pos": "4",
@@ -276,12 +276,12 @@
     {
      "pos": "5",
      "equipo": "GALOGRIN PALACIOS",
-     "pj": "4",
+     "pj": "5",
      "pg": "2",
-     "pp": "2",
+     "pp": "3",
      "pf": "102",
-     "pc": "71",
-     "pts": "6"
+     "pc": "121",
+     "pts": "7"
     },
     {
      "pos": "6",
