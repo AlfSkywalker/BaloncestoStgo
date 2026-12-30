@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-30T08:56+00:00",
+ "actualizado": "2026-12-30T20:48+00:00",
  "grupos": [
   {
    "nombre": "Preminibasket masculino · Santiago, 1ª fase · Grupo 2",
@@ -862,7 +862,7 @@
     },
     {
      "pos": "2",
-     "equipo": "GALOTEO",
+     "equipo": "OSVENTOS GALOTEO",
      "pj": "4",
      "pg": "3",
      "pp": "1",
@@ -919,7 +919,7 @@
        "local": "CLUNY",
        "pl": "4",
        "pv": "44",
-       "visitante": "GALOTEO",
+       "visitante": "OSVENTOS GALOTEO",
        "fecha": "14/11/2026 12:00",
        "campo": "RESTOLLAL 3"
       },
@@ -953,7 +953,7 @@
        "campo": "RESTOLLAL 3"
       },
       {
-       "local": "GALOTEO",
+       "local": "OSVENTOS GALOTEO",
        "pl": "41",
        "pv": "22",
        "visitante": "La Salle Proyde",
@@ -985,7 +985,7 @@
        "local": "A.D. MANUEL PELETEIRO",
        "pl": "22",
        "pv": "46",
-       "visitante": "GALOTEO",
+       "visitante": "OSVENTOS GALOTEO",
        "fecha": "12/12/2026 9:30",
        "campo": "RESTOLLAL 3"
       },
@@ -1011,7 +1011,7 @@
        "campo": "RESTOLLAL 1"
       },
       {
-       "local": "GALOTEO",
+       "local": "OSVENTOS GALOTEO",
        "pl": "26",
        "pv": "31",
        "visitante": "DELEITE BALONCESTO GALDEA PÍNTEGA",
@@ -1043,7 +1043,7 @@
        "local": "REES SOLAR GALO QUIROGA",
        "pl": "0",
        "pv": "0",
-       "visitante": "GALOTEO",
+       "visitante": "OSVENTOS GALOTEO",
        "fecha": "16/01/2027 12:00",
        "campo": "OS TILOS"
       },
@@ -1080,7 +1080,7 @@
      "localidad": "Teo"
     },
     {
-     "equipo": "GALOTEO",
+     "equipo": "OSVENTOS GALOTEO",
      "club": "CD GALOGRIN",
      "localidad": "Teo"
     },
